@@ -1,0 +1,67 @@
+{
+  "full": {
+    "bundle_bytes": 410394,
+    "bundle_sha256": "7d8c54cf5b00d9f56e4fab2cf2036c8552b6d2e408473a848ac5c8312028a4ec",
+    "differences": {
+      "changed": {},
+      "missing": [],
+      "unexpected": []
+    },
+    "expected_refs": 19,
+    "git_version": "git version 2.56.1",
+    "integrity": "pass",
+    "manifest_sha256": "5be78d3269eb94cf49dbea172dfed766418c1d53956d1a39e6cc2b501f821a30",
+    "object_format": "sha1",
+    "observed_refs": 19,
+    "schema": "bundle-scope/v1",
+    "scope": "match",
+    "status": "pass"
+  },
+  "independent_mirror_checks": {
+    "both_fsck_exit": 0,
+    "full_refs": 19,
+    "main_only_refs": 1,
+    "source_manifest_matches_show_ref": true
+  },
+  "main": "87b33af0cee8ddc65eb759ac37284163a649a9af",
+  "main_only": {
+    "bundle_bytes": 409093,
+    "bundle_sha256": "7e8dc6489333af2d9e23e4665db26876ceb739be58b5f10e5c6485c628b92edc",
+    "differences": {
+      "changed": {},
+      "missing": [
+        "refs/heads/firsterror-v06",
+        "refs/heads/group-audit-v04",
+        "refs/heads/kernelbench-portability-study",
+        "refs/heads/openr1-label-audit",
+        "refs/heads/paired-audit-v05",
+        "refs/heads/processbench-first-error-audit",
+        "refs/heads/research/agenthorizon-pairs-20261229",
+        "refs/heads/research/lhtb-checkpoint-weight-audit",
+        "refs/heads/research/repeat-gate-sensitivity",
+        "refs/heads/research/swepro-version-audit",
+        "refs/heads/research/tb21-repeat-histogram-20261229",
+        "refs/heads/source-v02-complete",
+        "refs/heads/topk-v03",
+        "refs/tags/v0.2.0",
+        "refs/tags/v0.3.0",
+        "refs/tags/v0.4.0",
+        "refs/tags/v0.5.0",
+        "refs/tags/v0.6.0"
+      ],
+      "unexpected": []
+    },
+    "expected_refs": 19,
+    "git_version": "git version 2.56.1",
+    "integrity": "pass",
+    "manifest_sha256": "5be78d3269eb94cf49dbea172dfed766418c1d53956d1a39e6cc2b501f821a30",
+    "object_format": "sha1",
+    "observed_refs": 1,
+    "schema": "bundle-scope/v1",
+    "scope": "mismatch",
+    "status": "mismatch"
+  },
+  "manifest": "public-scoregap-manifest.json",
+  "observed_utc_date": "2027-01-01",
+  "repository": "https://github.com/dots1355/scoregap-eval"
+}

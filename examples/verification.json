@@ -1,0 +1,25 @@
+{
+  "cases": {
+    "all": {
+      "integrity": "pass",
+      "missing": [],
+      "reachable_commits": 3,
+      "refs": 3,
+      "scope": "match",
+      "status": "pass"
+    },
+    "main": {
+      "integrity": "pass",
+      "missing": [
+        "refs/heads/legacy",
+        "refs/tags/release"
+      ],
+      "reachable_commits": 2,
+      "refs": 1,
+      "scope": "mismatch",
+      "status": "mismatch"
+    }
+  },
+  "source_reachable_commits": 3,
+  "source_refs": 3
+}
