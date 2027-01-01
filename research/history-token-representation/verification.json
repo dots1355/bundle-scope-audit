@@ -1,0 +1,14 @@
+{
+  "itsdangerous": {
+    "blob_hash_and_two_token_roundtrips": 333,
+    "commits_reconstructed_and_compared": 677,
+    "eligible_occurrences": 9594,
+    "sql_scalar_checks": 52
+  },
+  "markupsafe": {
+    "blob_hash_and_two_token_roundtrips": 333,
+    "commits_reconstructed_and_compared": 869,
+    "eligible_occurrences": 13590,
+    "sql_scalar_checks": 52
+  }
+}
