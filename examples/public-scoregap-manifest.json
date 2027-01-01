@@ -1,0 +1,25 @@
+{
+  "object_format": "sha1",
+  "refs": {
+    "refs/heads/firsterror-v06": "54563f52206a892fe56e439fe0c5f3134769ed88",
+    "refs/heads/group-audit-v04": "95394e8143f736ee4906bb228e5c4050f2f432b4",
+    "refs/heads/kernelbench-portability-study": "32f5f870c9761fff888b7031ee5a242acd03251f",
+    "refs/heads/main": "87b33af0cee8ddc65eb759ac37284163a649a9af",
+    "refs/heads/openr1-label-audit": "c58a704dc05f2370e377fcdb1598c9d69d86b788",
+    "refs/heads/paired-audit-v05": "39d8e9e70eed4a6c50b80d728afc3a39004bd626",
+    "refs/heads/processbench-first-error-audit": "a12318290624caabad3c0d64eee2e09c00adbc04",
+    "refs/heads/research/agenthorizon-pairs-20261229": "b51279d017f31afb60c9402e1ec2d20a85754f50",
+    "refs/heads/research/lhtb-checkpoint-weight-audit": "d5393e372e9a092812994e20a04dfce95d6419c3",
+    "refs/heads/research/repeat-gate-sensitivity": "9e8b57a67a9d792f1d963fbe493aedf09ceaf19c",
+    "refs/heads/research/swepro-version-audit": "e88419538aa88c3094789026e7ae76a88624391f",
+    "refs/heads/research/tb21-repeat-histogram-20261229": "b05d5274ec5f5ceb0ee755910fc138f49c4d59f0",
+    "refs/heads/source-v02-complete": "757d9259b4dd546171d7b19e92dfce90fd17efaf",
+    "refs/heads/topk-v03": "d5ded03fc43597b85ed7b003ec3d0c36dc2677fb",
+    "refs/tags/v0.2.0": "280919056ecc03ef626b2b1865fc51529156ec6d",
+    "refs/tags/v0.3.0": "b560551827952e638cca3d38692bdd447a9e0ddd",
+    "refs/tags/v0.4.0": "9367f8127d7c26362fe6036fd588b53286dac8de",
+    "refs/tags/v0.5.0": "06eb9c0f511db390d63c18b950f525ca9f4c519d",
+    "refs/tags/v0.6.0": "58d03574a7f968e520e849d8155b1de90e7ccdf1"
+  },
+  "schema": "bundle-scope/v1"
+}
