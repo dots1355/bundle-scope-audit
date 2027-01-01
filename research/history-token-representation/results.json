@@ -1,0 +1,180 @@
+{
+  "repositories": {
+    "itsdangerous": {
+      "first_parent_ancestry": {
+        "changed_postimage_events": {
+          "bytes": 2892334,
+          "cl100k_base": 640538,
+          "files": 306,
+          "o200k_base": 642833
+        },
+        "commits": 369,
+        "distinct_blobs": {
+          "bytes": 2792066,
+          "cl100k_base": 618447,
+          "files": 295,
+          "o200k_base": 620584
+        },
+        "distinct_path_blob": {
+          "bytes": 2845665,
+          "cl100k_base": 630254,
+          "files": 302,
+          "o200k_base": 632484
+        },
+        "historical_blobs_absent_from_tip": {
+          "bytes": 2732503,
+          "cl100k_base": 604788,
+          "files": 280,
+          "o200k_base": 606964
+        },
+        "merges": 202,
+        "snapshot_occurrences": {
+          "bytes": 20201287,
+          "cl100k_base": 4558783,
+          "files": 4581,
+          "o200k_base": 4567623
+        }
+      },
+      "full_ancestry": {
+        "changed_postimage_events": {
+          "bytes": 4146069,
+          "cl100k_base": 918186,
+          "files": 519,
+          "o200k_base": 920732
+        },
+        "commits": 677,
+        "distinct_blobs": {
+          "bytes": 2995002,
+          "cl100k_base": 662751,
+          "files": 333,
+          "o200k_base": 665025
+        },
+        "distinct_path_blob": {
+          "bytes": 3048601,
+          "cl100k_base": 674558,
+          "files": 340,
+          "o200k_base": 676925
+        },
+        "historical_blobs_absent_from_tip": {
+          "bytes": 2935439,
+          "cl100k_base": 649092,
+          "files": 318,
+          "o200k_base": 651405
+        },
+        "merges": 241,
+        "snapshot_occurrences": {
+          "bytes": 38673490,
+          "cl100k_base": 8719971,
+          "files": 9594,
+          "o200k_base": 8728329
+        }
+      },
+      "tip": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "tip_distinct_blobs": {
+        "bytes": 59563,
+        "cl100k_base": 13659,
+        "files": 15,
+        "o200k_base": 13620
+      },
+      "tip_license_sha256": "63af09891b6be8ad1a4252ed43af0f4efba7fc948e228367bed7f3c5ae0b09d7",
+      "tip_path_occurrences": {
+        "bytes": 59563,
+        "cl100k_base": 13659,
+        "files": 15,
+        "o200k_base": 13620
+      }
+    },
+    "markupsafe": {
+      "first_parent_ancestry": {
+        "changed_postimage_events": {
+          "bytes": 1348721,
+          "cl100k_base": 344018,
+          "files": 282,
+          "o200k_base": 350792
+        },
+        "commits": 407,
+        "distinct_blobs": {
+          "bytes": 1311902,
+          "cl100k_base": 333741,
+          "files": 272,
+          "o200k_base": 340362
+        },
+        "distinct_path_blob": {
+          "bytes": 1339082,
+          "cl100k_base": 341807,
+          "files": 277,
+          "o200k_base": 348573
+        },
+        "historical_blobs_absent_from_tip": {
+          "bytes": 1278352,
+          "cl100k_base": 324841,
+          "files": 258,
+          "o200k_base": 331299
+        },
+        "merges": 258,
+        "snapshot_occurrences": {
+          "bytes": 13218779,
+          "cl100k_base": 3568045,
+          "files": 6159,
+          "o200k_base": 3642939
+        }
+      },
+      "full_ancestry": {
+        "changed_postimage_events": {
+          "bytes": 2708218,
+          "cl100k_base": 694620,
+          "files": 530,
+          "o200k_base": 708306
+        },
+        "commits": 869,
+        "distinct_blobs": {
+          "bytes": 1745635,
+          "cl100k_base": 443302,
+          "files": 333,
+          "o200k_base": 452162
+        },
+        "distinct_path_blob": {
+          "bytes": 1772815,
+          "cl100k_base": 451368,
+          "files": 338,
+          "o200k_base": 460373
+        },
+        "historical_blobs_absent_from_tip": {
+          "bytes": 1712085,
+          "cl100k_base": 434402,
+          "files": 319,
+          "o200k_base": 443099
+        },
+        "merges": 325,
+        "snapshot_occurrences": {
+          "bytes": 28676745,
+          "cl100k_base": 7718204,
+          "files": 13590,
+          "o200k_base": 7881869
+        }
+      },
+      "tip": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "tip_distinct_blobs": {
+        "bytes": 33550,
+        "cl100k_base": 8900,
+        "files": 14,
+        "o200k_base": 9063
+      },
+      "tip_license_sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "tip_path_occurrences": {
+        "bytes": 33550,
+        "cl100k_base": 8900,
+        "files": 14,
+        "o200k_base": 9063
+      }
+    }
+  },
+  "schema": "history-representation-study-v1",
+  "suffixes": [
+    ".py",
+    ".pyi",
+    ".c",
+    ".h"
+  ],
+  "tiktoken": "0.12.0"
+}
