@@ -1,0 +1,18 @@
+{
+  "commits": [
+    "c5cae0f1942c8d7727372c7b1f6b485aa39e4421"
+  ],
+  "gitlink_distinct_commit_strings": 0,
+  "gitlink_path_occurrences": 0,
+  "lfs_declared_path_bytes": 721064516426,
+  "lfs_distinct_declared_bytes_nonconflicting": 704678568612,
+  "lfs_distinct_oid_count": 2493,
+  "lfs_path_occurrences": 2564,
+  "payload_object_statuses": {
+    "not_checked": 2493
+  },
+  "small_regular_path_occurrences": 2579,
+  "snapshot_count": 1,
+  "snapshot_entries": 4890,
+  "unsupported_candidate_occurrences": 0
+}
