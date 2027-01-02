@@ -1,0 +1,138 @@
+{
+  "sha1": {
+    "both_commits_same_length_corrupt_payload": {
+      "gitlink_distinct_commit_strings": 1,
+      "gitlink_path_occurrences": 1,
+      "lfs_declared_path_bytes": 58,
+      "lfs_distinct_declared_bytes_nonconflicting": 37,
+      "lfs_distinct_oid_count": 2,
+      "lfs_path_occurrences": 3,
+      "payload_object_statuses": {
+        "hash_mismatch": 1,
+        "missing": 1
+      },
+      "small_regular_path_occurrences": 7,
+      "snapshot_count": 2,
+      "snapshot_entries": 9,
+      "unsupported_candidate_occurrences": 1
+    },
+    "both_commits_short_payload": {
+      "gitlink_distinct_commit_strings": 1,
+      "gitlink_path_occurrences": 1,
+      "lfs_declared_path_bytes": 58,
+      "lfs_distinct_declared_bytes_nonconflicting": 37,
+      "lfs_distinct_oid_count": 2,
+      "lfs_path_occurrences": 3,
+      "payload_object_statuses": {
+        "missing": 1,
+        "size_mismatch": 1
+      },
+      "small_regular_path_occurrences": 7,
+      "snapshot_count": 2,
+      "snapshot_entries": 9,
+      "unsupported_candidate_occurrences": 1
+    },
+    "both_commits_verified_payload": {
+      "gitlink_distinct_commit_strings": 1,
+      "gitlink_path_occurrences": 1,
+      "lfs_declared_path_bytes": 58,
+      "lfs_distinct_declared_bytes_nonconflicting": 37,
+      "lfs_distinct_oid_count": 2,
+      "lfs_path_occurrences": 3,
+      "payload_object_statuses": {
+        "missing": 1,
+        "verified": 1
+      },
+      "small_regular_path_occurrences": 7,
+      "snapshot_count": 2,
+      "snapshot_entries": 9,
+      "unsupported_candidate_occurrences": 1
+    },
+    "exact_ref_scope": "match",
+    "gitlink_commit_not_in_superproject": true,
+    "historical_gitlink_paths": 1,
+    "historical_pointer_paths": 3,
+    "native_bundle_verify_and_fsck": "pass",
+    "tip_only": {
+      "gitlink_distinct_commit_strings": 0,
+      "gitlink_path_occurrences": 0,
+      "lfs_declared_path_bytes": 0,
+      "lfs_distinct_declared_bytes_nonconflicting": 0,
+      "lfs_distinct_oid_count": 0,
+      "lfs_path_occurrences": 0,
+      "payload_object_statuses": {},
+      "small_regular_path_occurrences": 1,
+      "snapshot_count": 1,
+      "snapshot_entries": 1,
+      "unsupported_candidate_occurrences": 0
+    }
+  },
+  "sha256": {
+    "both_commits_same_length_corrupt_payload": {
+      "gitlink_distinct_commit_strings": 1,
+      "gitlink_path_occurrences": 1,
+      "lfs_declared_path_bytes": 58,
+      "lfs_distinct_declared_bytes_nonconflicting": 37,
+      "lfs_distinct_oid_count": 2,
+      "lfs_path_occurrences": 3,
+      "payload_object_statuses": {
+        "hash_mismatch": 1,
+        "missing": 1
+      },
+      "small_regular_path_occurrences": 7,
+      "snapshot_count": 2,
+      "snapshot_entries": 9,
+      "unsupported_candidate_occurrences": 1
+    },
+    "both_commits_short_payload": {
+      "gitlink_distinct_commit_strings": 1,
+      "gitlink_path_occurrences": 1,
+      "lfs_declared_path_bytes": 58,
+      "lfs_distinct_declared_bytes_nonconflicting": 37,
+      "lfs_distinct_oid_count": 2,
+      "lfs_path_occurrences": 3,
+      "payload_object_statuses": {
+        "missing": 1,
+        "size_mismatch": 1
+      },
+      "small_regular_path_occurrences": 7,
+      "snapshot_count": 2,
+      "snapshot_entries": 9,
+      "unsupported_candidate_occurrences": 1
+    },
+    "both_commits_verified_payload": {
+      "gitlink_distinct_commit_strings": 1,
+      "gitlink_path_occurrences": 1,
+      "lfs_declared_path_bytes": 58,
+      "lfs_distinct_declared_bytes_nonconflicting": 37,
+      "lfs_distinct_oid_count": 2,
+      "lfs_path_occurrences": 3,
+      "payload_object_statuses": {
+        "missing": 1,
+        "verified": 1
+      },
+      "small_regular_path_occurrences": 7,
+      "snapshot_count": 2,
+      "snapshot_entries": 9,
+      "unsupported_candidate_occurrences": 1
+    },
+    "exact_ref_scope": "match",
+    "gitlink_commit_not_in_superproject": true,
+    "historical_gitlink_paths": 1,
+    "historical_pointer_paths": 3,
+    "native_bundle_verify_and_fsck": "pass",
+    "tip_only": {
+      "gitlink_distinct_commit_strings": 0,
+      "gitlink_path_occurrences": 0,
+      "lfs_declared_path_bytes": 0,
+      "lfs_distinct_declared_bytes_nonconflicting": 0,
+      "lfs_distinct_oid_count": 0,
+      "lfs_path_occurrences": 0,
+      "payload_object_statuses": {},
+      "small_regular_path_occurrences": 1,
+      "snapshot_count": 1,
+      "snapshot_entries": 1,
+      "unsupported_candidate_occurrences": 0
+    }
+  }
+}
